@@ -1,0 +1,10 @@
+{
+  "name": "ryuko-remote-pairing-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Consent-based WebSocket pairing relay for RYUKO Remote",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "8.18.3" }
+}
